@@ -93,6 +93,6 @@ It didn't build this for me — but it made me build it better.
 
 Built by someone who learns best by actually building things and breaking them along the way.
 
-If you want to connect or just say hi — find me on **[LinkedIn](https://linkedin.com/in/ankitprashar15)** or drop a ⭐ on the repo. It genuinely makes my day.
+If you want to connect or just say hi — find me on **[LinkedIn](linkedin.com/in/ankitprashar15)** or drop a ⭐ on the repo. It genuinely makes my day.
 
 > *"The best way to learn is to build something you'd actually use."*
